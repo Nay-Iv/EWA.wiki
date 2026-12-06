@@ -1,4 +1,4 @@
-![/images/EWA_LOGO.png]
+[[/images/EWA_LOGO.png]]
 
 # **Everybody Wants an Adventure**
 
